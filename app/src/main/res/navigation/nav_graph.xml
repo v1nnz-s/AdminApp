@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/adminHomeFragment">
+
+    <fragment
+        android:id="@+id/adminHomeFragment"
+        android:name="com.example.productsadder.AdminHomeFragment"
+        android:label="Admin Home">
+        <action
+            android:id="@+id/action_adminHomeFragment_to_laporanPenjualanFragment"
+            app:destination="@id/laporanPenjualanFragment" />
+        <action
+            android:id="@+id/action_adminHomeFragment_to_addProductFragment"
+            app:destination="@id/addProductFragment" />
+        <action
+            android:id="@+id/action_adminHomeFragment_to_manageOrdersFragment"
+            app:destination="@id/manageOrdersFragment" />
+        <action
+            android:id="@+id/action_adminHomeFragment_to_manageUsersFragment"
+            app:destination="@id/manageUsersFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/laporanPenjualanFragment"
+        android:name="com.example.productsadder.fragments.LaporanPenjualanFragment"
+        tools:layout="@layout/fragment_laporan_penjualan"
+        android:label="Laporan Penjualan" />
+
+    <fragment
+        android:id="@+id/addProductFragment"
+        android:name="com.example.productsadder.fragments.TambahProdukFragment"
+        tools:layout="@layout/fragment_tambah_produk"
+        android:label="Tambah Produk" />
+
+    <fragment
+        android:id="@+id/manageOrdersFragment"
+        android:name="com.example.productsadder.fragments.KelolaPesananFragment"
+        tools:layout="@layout/fragment_kelola_pesanan"
+        android:label="Kelola Pesanan" />
+
+    <fragment
+        android:id="@+id/manageUsersFragment"
+        android:name="com.example.productsadder.fragments.KelolaPenggunaFragment"
+        tools:layout="@layout/fragment_kelola_pengguna"
+        android:label="Kelola Pengguna" />
+
+</navigation>

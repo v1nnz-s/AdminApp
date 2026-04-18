@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:background="@drawable/info_bg"
+    android:layout_marginBottom="4dp"
+    android:gravity="center_vertical">
+
+    <!-- Order Icon -->
+    <ImageView
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:src="@drawable/ic_order"
+        app:tint="@color/text_secondary"
+        android:layout_marginEnd="8dp" />
+
+    <!-- Order ID -->
+    <TextView
+        android:id="@+id/tv_order_id"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Order #001"
+        android:textSize="12sp"
+        android:textColor="@color/text_secondary"
+        android:maxLines="1"
+        android:ellipsize="end"
+        tools:text="Order #ORD20240115001" />
+
+    <!-- Order Amount -->
+    <TextView
+        android:id="@+id/tv_order_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rp 100.000"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:textColor="@color/success_color"
+        tools:text="Rp 125.000" />
+
+</LinearLayout>

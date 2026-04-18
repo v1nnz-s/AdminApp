@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">ProductsAdder</string>
+    <!-- Filter Options -->
+    <string name="filter_all">Semua Status</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_processing">Processing</string>
+    <string name="filter_shipped">Shipped</string>
+    <string name="filter_delivered">Delivered</string>
+
+    <!-- Status -->
+    <string name="status_pending">Pending</string>
+    <string name="status_processing">Processing</string>
+    <string name="status_shipped">Shipped</string>
+    <string name="status_delivered">Delivered</string>
+
+    <!-- Labels -->
+    <string name="label_order_id">ID Pesanan</string>
+    <string name="label_customer">Pelanggan</string>
+    <string name="label_date">Tanggal</string>
+    <string name="label_total">Total</string>
+    <string name="label_items">Items</string>
+    <string name="btn_detail">Detail</string>
+    <string name="btn_update">Update</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_confirm">Konfirmasi</string>
+
+    <!-- Messages -->
+    <string name="msg_no_orders">Tidak ada pesanan</string>
+    <string name="msg_loading">Memuat data...</string>
+    <string name="msg_update_success">Status berhasil diupdate</string>
+    <string name="msg_update_failed">Gagal mengupdate status</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string-array name="status_filter_array">
+        <item>Semua</item>
+        <item>Pending</item>
+        <item>Processing</item>
+        <item>Completed</item>
+        <item>Cancelled</item>
+    </string-array>
+
+</resources>
